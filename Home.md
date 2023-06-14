@@ -59,4 +59,4 @@ Kanban — это метод повышения качества сервиса:
 1. [ Что такое Agile?](https://www.atlassian.com/ru/agile)
 1. [ Agile-манифест разработки программного обеспечения](https://agilemanifesto.org/iso/ru/manifesto.html)
 1. [ ГОСТ Р ИСО 9241-151-2014](https://docs.cntd.ru/document/1200113012)
-1. [ URL] (https://en.wikipedia.org/wiki/URL)
+1. [ URL](https://en.wikipedia.org/wiki/URL)
